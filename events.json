@@ -6877,5 +6877,41 @@
     "free": false,
     "region": "West Yorkshire",
     "time": "7:00pm – 10:00pm"
+  },
+  {
+    "id": 377,
+    "name": "LIVE ONLINE Skate-Start 2027",
+    "day": "05",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "JOIN US LIVE",
+    "location": "Leeds",
+    "price": "See listing for price",
+    "types": [
+      "lesson"
+    ],
+    "desc": "Join Mel for weekly 1 hour training, with full access to replay videos and a group chat.",
+    "link": "https://www.theskatesanctuary.co.uk/events/live-online-skate-start-2027-2027-01-05-19-00",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "7:00 pm – 8:00 pm"
+  },
+  {
+    "id": 378,
+    "name": "LIVE ONLINE Skate-Start 2027",
+    "day": "12",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "JOIN US LIVE",
+    "location": "Leeds",
+    "price": "See listing for price",
+    "types": [
+      "lesson"
+    ],
+    "desc": "Join Mel for weekly 1 hour training, with full access to replay videos and a group chat.",
+    "link": "https://www.theskatesanctuary.co.uk/events/live-online-skate-start-2027-2027-01-12-19-00",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "7:00 pm – 8:00 pm"
   }
 ]
