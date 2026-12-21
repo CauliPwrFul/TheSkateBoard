@@ -6877,5 +6877,23 @@
     "free": false,
     "region": "West Yorkshire",
     "time": "7:00pm – 10:00pm"
+  },
+  {
+    "id": 377,
+    "name": "Levels 1 & 2: Coached Skate Session (Age 17+)",
+    "day": "27",
+    "month": "Dec",
+    "year": "2026",
+    "venue": "The Skate Sanctuary",
+    "location": "Leeds, LS9",
+    "price": "See listing for price",
+    "types": [
+      "social"
+    ],
+    "desc": "Our coach team is here to work with you to overcome your obstacles to roller skating. Book on this special session to get started in a supportive environment.",
+    "link": "https://www.theskatesanctuary.co.uk/events/levels-1-2-coached-skate-session-age-17",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "10:00 am – 12:00 pm"
   }
 ]
