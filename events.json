@@ -6877,5 +6877,221 @@
     "free": false,
     "region": "West Yorkshire",
     "time": "7:00pm – 10:00pm"
+  },
+  {
+    "id": 377,
+    "name": "Family Quad & Inline Night",
+    "day": "08",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "LS-TEN",
+    "location": "Leeds, LS10",
+    "price": "£8.00",
+    "types": [
+      "family"
+    ],
+    "desc": "A beginner- and under-13-friendly Friday night quad and inline skating session at LS-TEN's skatepark, with jams and games. Skate hire available.",
+    "link": "https://ls-ten.org/quad-and-roller-skate-night",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "6:00pm – 7:00pm"
+  },
+  {
+    "id": 378,
+    "name": "Family Quad & Inline Night",
+    "day": "15",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "LS-TEN",
+    "location": "Leeds, LS10",
+    "price": "£8.00",
+    "types": [
+      "family"
+    ],
+    "desc": "A beginner- and under-13-friendly Friday night quad and inline skating session at LS-TEN's skatepark, with jams and games. Skate hire available.",
+    "link": "https://ls-ten.org/quad-and-roller-skate-night",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "6:00pm – 7:00pm"
+  },
+  {
+    "id": 379,
+    "name": "Family Quad & Inline Night",
+    "day": "22",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "LS-TEN",
+    "location": "Leeds, LS10",
+    "price": "£8.00",
+    "types": [
+      "family"
+    ],
+    "desc": "A beginner- and under-13-friendly Friday night quad and inline skating session at LS-TEN's skatepark, with jams and games. Skate hire available.",
+    "link": "https://ls-ten.org/quad-and-roller-skate-night",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "6:00pm – 7:00pm"
+  },
+  {
+    "id": 380,
+    "name": "Family Quad & Inline Night",
+    "day": "29",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "LS-TEN",
+    "location": "Leeds, LS10",
+    "price": "£8.00",
+    "types": [
+      "family"
+    ],
+    "desc": "A beginner- and under-13-friendly Friday night quad and inline skating session at LS-TEN's skatepark, with jams and games. Skate hire available.",
+    "link": "https://ls-ten.org/quad-and-roller-skate-night",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "6:00pm – 7:00pm"
+  },
+  {
+    "id": 381,
+    "name": "Family Quad & Inline Night",
+    "day": "05",
+    "month": "Feb",
+    "year": "2027",
+    "venue": "LS-TEN",
+    "location": "Leeds, LS10",
+    "price": "£8.00",
+    "types": [
+      "family"
+    ],
+    "desc": "A beginner- and under-13-friendly Friday night quad and inline skating session at LS-TEN's skatepark, with jams and games. Skate hire available.",
+    "link": "https://ls-ten.org/quad-and-roller-skate-night",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "6:00pm – 7:00pm"
+  },
+  {
+    "id": 382,
+    "name": "Family Quad & Inline Night",
+    "day": "12",
+    "month": "Feb",
+    "year": "2027",
+    "venue": "LS-TEN",
+    "location": "Leeds, LS10",
+    "price": "£8.00",
+    "types": [
+      "family"
+    ],
+    "desc": "A beginner- and under-13-friendly Friday night quad and inline skating session at LS-TEN's skatepark, with jams and games. Skate hire available.",
+    "link": "https://ls-ten.org/quad-and-roller-skate-night",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "6:00pm – 7:00pm"
+  },
+  {
+    "id": 383,
+    "name": "Family Quad & Inline Night",
+    "day": "19",
+    "month": "Feb",
+    "year": "2027",
+    "venue": "LS-TEN",
+    "location": "Leeds, LS10",
+    "price": "£8.00",
+    "types": [
+      "family"
+    ],
+    "desc": "A beginner- and under-13-friendly Friday night quad and inline skating session at LS-TEN's skatepark, with jams and games. Skate hire available.",
+    "link": "https://ls-ten.org/quad-and-roller-skate-night",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "6:00pm – 7:00pm"
+  },
+  {
+    "id": 384,
+    "name": "Family Quad & Inline Night",
+    "day": "26",
+    "month": "Feb",
+    "year": "2027",
+    "venue": "LS-TEN",
+    "location": "Leeds, LS10",
+    "price": "£8.00",
+    "types": [
+      "family"
+    ],
+    "desc": "A beginner- and under-13-friendly Friday night quad and inline skating session at LS-TEN's skatepark, with jams and games. Skate hire available.",
+    "link": "https://ls-ten.org/quad-and-roller-skate-night",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "6:00pm – 7:00pm"
+  },
+  {
+    "id": 385,
+    "name": "Quad & Inline Night",
+    "day": "08",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "LS-TEN",
+    "location": "Leeds, LS10",
+    "price": "£11.50",
+    "types": [
+      "social"
+    ],
+    "desc": "Friday night quad and inline skating drop-in session at LS-TEN's skatepark, open to all abilities. Skate hire available.",
+    "link": "https://ls-ten.org/quad-and-roller-skate-night",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "7:00pm – 10:00pm"
+  },
+  {
+    "id": 386,
+    "name": "Quad & Inline Night",
+    "day": "15",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "LS-TEN",
+    "location": "Leeds, LS10",
+    "price": "£11.50",
+    "types": [
+      "social"
+    ],
+    "desc": "Friday night quad and inline skating drop-in session at LS-TEN's skatepark, open to all abilities. Skate hire available.",
+    "link": "https://ls-ten.org/quad-and-roller-skate-night",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "7:00pm – 10:00pm"
+  },
+  {
+    "id": 387,
+    "name": "Quad & Inline Night",
+    "day": "22",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "LS-TEN",
+    "location": "Leeds, LS10",
+    "price": "£11.50",
+    "types": [
+      "social"
+    ],
+    "desc": "Friday night quad and inline skating drop-in session at LS-TEN's skatepark, open to all abilities. Skate hire available.",
+    "link": "https://ls-ten.org/quad-and-roller-skate-night",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "7:00pm – 10:00pm"
+  },
+  {
+    "id": 388,
+    "name": "Quad & Inline Night",
+    "day": "29",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "LS-TEN",
+    "location": "Leeds, LS10",
+    "price": "£11.50",
+    "types": [
+      "social"
+    ],
+    "desc": "Friday night quad and inline skating drop-in session at LS-TEN's skatepark, open to all abilities. Skate hire available.",
+    "link": "https://ls-ten.org/quad-and-roller-skate-night",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "7:00pm – 10:00pm"
   }
 ]
