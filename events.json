@@ -6877,5 +6877,59 @@
     "free": false,
     "region": "West Yorkshire",
     "time": "7:00pm – 10:00pm"
+  },
+  {
+    "id": 377,
+    "name": "Studio & Shop closed",
+    "day": "26",
+    "month": "Dec",
+    "year": "2026",
+    "venue": "The Skate Sanctuary",
+    "location": "Leeds, LS9",
+    "price": "See listing for price",
+    "types": [
+      "social"
+    ],
+    "desc": "Our Studio and Shop is closed on December 24th 2026, December 25th 2026 and 1st January 2027",
+    "link": "https://www.theskatesanctuary.co.uk/events/studio-shop-closed-2026-12-26-07-00",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "7:00 am – 11:00 pm"
+  },
+  {
+    "id": 378,
+    "name": "Family Quad & Inline Night",
+    "day": "11",
+    "month": "Dec",
+    "year": "2026",
+    "venue": "LS-TEN",
+    "location": "Leeds, LS10",
+    "price": "£8.00",
+    "types": [
+      "family"
+    ],
+    "desc": "A beginner- and under-13-friendly Friday night quad and inline skating session at LS-TEN's skatepark, with jams and games. Skate hire available.",
+    "link": "https://ls-ten.org/quad-and-roller-skate-night",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "6:00pm – 7:00pm"
+  },
+  {
+    "id": 379,
+    "name": "Family Quad & Inline Night",
+    "day": "18",
+    "month": "Dec",
+    "year": "2026",
+    "venue": "LS-TEN",
+    "location": "Leeds, LS10",
+    "price": "£8.00",
+    "types": [
+      "family"
+    ],
+    "desc": "A beginner- and under-13-friendly Friday night quad and inline skating session at LS-TEN's skatepark, with jams and games. Skate hire available.",
+    "link": "https://ls-ten.org/quad-and-roller-skate-night",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "6:00pm – 7:00pm"
   }
 ]
