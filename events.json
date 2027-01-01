@@ -6877,5 +6877,1260 @@
     "free": false,
     "region": "West Yorkshire",
     "time": "7:00pm – 10:00pm"
+  },
+  {
+    "id": 377,
+    "name": "Introduction to... Downtown",
+    "day": "16",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "The Skate Sanctuary",
+    "location": "Leeds, LS9",
+    "price": "See listing for price",
+    "types": [
+      "disco"
+    ],
+    "desc": "Roller Dance series for Level 2+ skaters. This series is designed to help you learn roller dance vocabulary and feel more confident to join in at roller discos, skate parties and festivals. Skate hire available for a small additional fee",
+    "link": "https://www.theskatesanctuary.co.uk/events/introduction-to-downtown-2027-01-16-11-00",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "11:00 am – 12:00 pm"
+  },
+  {
+    "id": 378,
+    "name": "Age 5+ Drop-In Skate",
+    "day": "16",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "Ramgarhia Sikh Sports Centre",
+    "location": "Leeds, LS7",
+    "price": "£5",
+    "types": [
+      "social"
+    ],
+    "desc": "Come and skate, shuffle, chat, drink tea. Usually weekday sessions are quieter! All tickets £5. Skate hire available for a small additional fee",
+    "link": "https://www.theskatesanctuary.co.uk/events/age-5-drop-in-skate-2027-01-16-12-00",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "12:00 pm – 2:00 pm"
+  },
+  {
+    "id": 379,
+    "name": "Adults Afternoon Practise",
+    "day": "16",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "The Skate Sanctuary",
+    "location": "Leeds, LS9",
+    "price": "See listing for price",
+    "types": [
+      "social"
+    ],
+    "desc": "Drop in to practise, move or chat. Skate hire available for a small additional fee.",
+    "link": "https://www.theskatesanctuary.co.uk/events/adults-afternoon-practise-2027-01-16-16-30",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "4:30 pm – 6:00 pm"
+  },
+  {
+    "id": 380,
+    "name": "Level 1 : Roller Skate Fundamentals (17+)",
+    "day": "17",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "Ramgarhia Sikh Sports Centre",
+    "location": "Leeds, LS7",
+    "price": "See listing for price",
+    "types": [
+      "lesson"
+    ],
+    "desc": "Suitable for those with little or no experience on roller skates. We will support you to feel more confident on your wheels. This week: Introduction to roller skating: gearing up, falling, moving forwards & stopping",
+    "link": "https://www.theskatesanctuary.co.uk/events/level-1-roller-skate-fundamentals-17-2027-01-17-10-00",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "10:00 am – 11:00 am"
+  },
+  {
+    "id": 381,
+    "name": "Level 2: Roller Skate Fundamentals (17+)",
+    "day": "17",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "Ramgarhia Sikh Sports Centre",
+    "location": "Leeds, LS7",
+    "price": "See listing for price",
+    "types": [
+      "lesson"
+    ],
+    "desc": "We will support you to feel more confident on your wheels. Skate hire available for a small additional fee. This week: Balancing on one leg, Intro to backwards (B)",
+    "link": "https://www.theskatesanctuary.co.uk/events/level-2-roller-skate-fundamentals-17-2027-01-17-11-00",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "11:00 am – 12:00 pm"
+  },
+  {
+    "id": 382,
+    "name": "Age 5+ Drop-In Skate",
+    "day": "17",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "Ramgarhia Sikh Sports Centre",
+    "location": "Leeds, LS7",
+    "price": "£5",
+    "types": [
+      "social"
+    ],
+    "desc": "Come and skate, shuffle, chat, drink tea. Usually weekday sessions are quieter! All tickets £5. Skate hire available for a small additional fee",
+    "link": "https://www.theskatesanctuary.co.uk/events/age-5-drop-in-skate-2027-01-17-12-00",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "12:00 pm – 2:00 pm"
+  },
+  {
+    "id": 383,
+    "name": "Level 3 Skate Skills Workshop 17+",
+    "day": "17",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "Ramgarhia Sikh Sports Centre",
+    "location": "Leeds, LS7",
+    "price": "See listing for price",
+    "types": [
+      "workshop",
+      "lesson"
+    ],
+    "desc": "1hr level 3 skills class for confident skaters, who want new challenges and excitement. This week: Transitions - pivots and jumping on dominant side (B)",
+    "link": "https://www.theskatesanctuary.co.uk/events/level-3-skate-skills-workshop-17-2027-01-17-16-30",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "4:30 pm – 5:30 pm"
+  },
+  {
+    "id": 384,
+    "name": "Level 4: Skate Skills Workshop 17+",
+    "day": "17",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "Ramgarhia Sikh Sports Centre",
+    "location": "Leeds, LS7",
+    "price": "See listing for price",
+    "types": [
+      "workshop",
+      "lesson"
+    ],
+    "desc": "1hr level 4 skills class for confident skaters, who want new challenges and excitement. This week: Linking Transistions - in both directions (B)",
+    "link": "https://www.theskatesanctuary.co.uk/events/level-4-skate-skills-workshop-17-2027-01-17-17-30",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "5:30 pm – 6:30 pm"
+  },
+  {
+    "id": 385,
+    "name": "Age 5+ Drop-In Skate",
+    "day": "18",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "Ramgarhia Sikh Sports Centre",
+    "location": "Leeds, LS7",
+    "price": "£5",
+    "types": [
+      "social"
+    ],
+    "desc": "Come and skate, shuffle, chat, drink tea. Usually weekday sessions are quieter! All tickets £5. Skate hire available for a small additional fee",
+    "link": "https://www.theskatesanctuary.co.uk/events/age-5-drop-in-skate-2027-01-18-12-00",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "12:00 pm – 2:00 pm"
+  },
+  {
+    "id": 386,
+    "name": "Adult Lv2 Skate Course Week 3 (of 6) (17+)",
+    "day": "18",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "The Skate Sanctuary",
+    "location": "Leeds, LS9",
+    "price": "See listing for price",
+    "types": [
+      "lesson"
+    ],
+    "desc": "Continue to Learn with our Level 2 course. Small group size. Intensive 6 week course + bonus class.",
+    "link": "https://www.theskatesanctuary.co.uk/events/adult-lv2-skate-course-week-3-of-6-17-2027-01-18-18-00",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "6:00 pm – 7:30 pm"
+  },
+  {
+    "id": 387,
+    "name": "Adult Lv3 Skate Course Week 3 (of 6) (17+)",
+    "day": "18",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "The Skate Sanctuary",
+    "location": "Leeds, LS9",
+    "price": "See listing for price",
+    "types": [
+      "lesson"
+    ],
+    "desc": "Continue to Learn with our Level 3 course. Small group size. Intensive 6 week course + bonus class.",
+    "link": "https://www.theskatesanctuary.co.uk/events/adult-lv3-skate-course-week-3-of-6-17-2027-01-18-19-30",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "7:30 pm – 9:00 pm"
+  },
+  {
+    "id": 388,
+    "name": "LIVE ONLINE Skate-Start 2027",
+    "day": "19",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "JOIN US LIVE",
+    "location": "Leeds",
+    "price": "See listing for price",
+    "types": [
+      "lesson"
+    ],
+    "desc": "Join Mel for weekly 1 hour training, with full access to replay videos and a group chat.",
+    "link": "https://www.theskatesanctuary.co.uk/events/live-online-skate-start-2027-2027-01-19-19-00",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "7:00 pm – 8:00 pm"
+  },
+  {
+    "id": 389,
+    "name": "Age 5+ Drop-In Skate",
+    "day": "20",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "Ramgarhia Sikh Sports Centre",
+    "location": "Leeds, LS7",
+    "price": "£5",
+    "types": [
+      "social"
+    ],
+    "desc": "Come and skate, shuffle, chat, drink tea. Usually weekday sessions are quieter! All tickets £5. Skate hire available for a small additional fee",
+    "link": "https://www.theskatesanctuary.co.uk/events/age-5-drop-in-skate-2027-01-20-12-00",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "12:00 pm – 2:00 pm"
+  },
+  {
+    "id": 390,
+    "name": "Kids All Levels Skate Class Age 7+",
+    "day": "20",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "The Skate Sanctuary",
+    "location": "Leeds, LS9",
+    "price": "See listing for price",
+    "types": [
+      "lesson",
+      "family"
+    ],
+    "desc": "Continue to learn new skills and consolidate essential core techniques for skaters. Quad or inlines welcome. Skate hire available for a small additional fee. Please check your child has the experience required for the session.",
+    "link": "https://www.theskatesanctuary.co.uk/events/kids-all-levels-skate-class-age-7-2027-01-20-18-15",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "6:15 pm – 7:15 pm"
+  },
+  {
+    "id": 391,
+    "name": "Focus & Flow 17+ (WEEK 2)",
+    "day": "20",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "The Skate Sanctuary",
+    "location": "Leeds, LS9",
+    "price": "See listing for price",
+    "types": [
+      "lesson"
+    ],
+    "desc": "Suggested Level 3&4 The focus for this block of classes is TBC Week 1 - Preparation drills",
+    "link": "https://www.theskatesanctuary.co.uk/events/focus-flow-17-week-2-2027-01-20-19-30",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "7:30 pm – 9:00 pm"
+  },
+  {
+    "id": 392,
+    "name": "Age 5+ Drop-In Skate",
+    "day": "21",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "Ramgarhia Sikh Sports Centre",
+    "location": "Leeds, LS7",
+    "price": "£5",
+    "types": [
+      "social"
+    ],
+    "desc": "Come and skate, shuffle, chat, drink tea. Usually weekday sessions are quieter! All tickets £5. Skate hire available for a small additional fee",
+    "link": "https://www.theskatesanctuary.co.uk/events/age-5-drop-in-skate-2027-01-21-12-00",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "12:00 pm – 2:00 pm"
+  },
+  {
+    "id": 393,
+    "name": "Adults Thursday Evening Drop In Session",
+    "day": "21",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "The Skate Sanctuary",
+    "location": "Leeds, LS9",
+    "price": "See listing for price",
+    "types": [
+      "social"
+    ],
+    "desc": "Drop in to practise, move or chat. Skate hire available for a small additional fee.",
+    "link": "https://www.theskatesanctuary.co.uk/events/adults-thursday-evening-drop-in-session-2027-01-21-18-00",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "6:00 pm – 7:30 pm"
+  },
+  {
+    "id": 394,
+    "name": "Adult Beginner Skate Course Week 3 (of 6) (17+)",
+    "day": "21",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "The Skate Sanctuary",
+    "location": "Leeds, LS9",
+    "price": "See listing for price",
+    "types": [
+      "lesson"
+    ],
+    "desc": "Adult learn to skate course. Small group size. Intensive 6 week course + bonus class. Absolute beginners.",
+    "link": "https://www.theskatesanctuary.co.uk/events/adult-beginner-skate-course-week-3-of-6-17-2027-01-21-19-30",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "7:30 pm – 9:00 pm"
+  },
+  {
+    "id": 395,
+    "name": "Age 5+ Drop-In Skate",
+    "day": "22",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "Ramgarhia Sikh Sports Centre",
+    "location": "Leeds, LS7",
+    "price": "£5",
+    "types": [
+      "social"
+    ],
+    "desc": "Come and skate, shuffle, chat, drink tea. Usually weekday sessions are quieter! All tickets £5. Skate hire available for a small additional fee",
+    "link": "https://www.theskatesanctuary.co.uk/events/age-5-drop-in-skate-2027-01-22-12-00",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "12:00 pm – 2:00 pm"
+  },
+  {
+    "id": 396,
+    "name": "Family Friendly Friday Eve Roller Disco 5+",
+    "day": "22",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "Ramgarhia Sikh Sports Centre",
+    "location": "Leeds, LS7",
+    "price": "See listing for price",
+    "types": [
+      "disco",
+      "family"
+    ],
+    "desc": "Ages 5+ welcome to our Family Friendly Friday session - expect disco lights and the occasional game in our studio. Skate hire available for a small additional price on the door.",
+    "link": "https://www.theskatesanctuary.co.uk/events/family-friendly-friday-eve-roller-disco-5-2027-01-22-17-00",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "5:00 pm – 7:00 pm"
+  },
+  {
+    "id": 397,
+    "name": "Friday Night Social 17+",
+    "day": "22",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "Ramgarhia Sikh Sports Centre",
+    "location": "Leeds, LS7",
+    "price": "See listing for price",
+    "types": [
+      "social"
+    ],
+    "desc": "Come and skate, have a chat, meet other skaters in the community and unwind! Our skate marshalls are here to ensure everyone has a great time and skate safely.",
+    "link": "https://www.theskatesanctuary.co.uk/events/friday-night-social-17-2027-01-22-19-30",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "7:30 pm – 10:00 pm"
+  },
+  {
+    "id": 398,
+    "name": "Introduction to... Hez & Zero",
+    "day": "23",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "The Skate Sanctuary",
+    "location": "Leeds, LS9",
+    "price": "See listing for price",
+    "types": [
+      "disco"
+    ],
+    "desc": "Roller Dance series for Level 2+ skaters. This series is designed to help you learn roller dance vocabulary and feel more confident to join in at roller discos, skate parties and festivals. Skate hire available for a small additional fee",
+    "link": "https://www.theskatesanctuary.co.uk/events/introduction-to-hez-zero-2027-01-23-11-00",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "11:00 am – 12:00 pm"
+  },
+  {
+    "id": 399,
+    "name": "Age 5+ Drop-In Skate",
+    "day": "23",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "Ramgarhia Sikh Sports Centre",
+    "location": "Leeds, LS7",
+    "price": "£5",
+    "types": [
+      "social"
+    ],
+    "desc": "Come and skate, shuffle, chat, drink tea. Usually weekday sessions are quieter! All tickets £5. Skate hire available for a small additional fee",
+    "link": "https://www.theskatesanctuary.co.uk/events/age-5-drop-in-skate-2027-01-23-12-00",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "12:00 pm – 2:00 pm"
+  },
+  {
+    "id": 400,
+    "name": "Adults Afternoon Practise",
+    "day": "23",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "The Skate Sanctuary",
+    "location": "Leeds, LS9",
+    "price": "See listing for price",
+    "types": [
+      "social"
+    ],
+    "desc": "Drop in to practise, move or chat. Skate hire available for a small additional fee.",
+    "link": "https://www.theskatesanctuary.co.uk/events/adults-afternoon-practise-2027-01-23-16-30",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "4:30 pm – 6:00 pm"
+  },
+  {
+    "id": 401,
+    "name": "Level 1 : Roller Skate Fundamentals (17+)",
+    "day": "24",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "Ramgarhia Sikh Sports Centre",
+    "location": "Leeds, LS7",
+    "price": "See listing for price",
+    "types": [
+      "lesson"
+    ],
+    "desc": "Suitable for those with little or no experience on roller skates. We will support you to feel more confident on your wheels. This week: Introduction to roller skating: gearing up, falling, moving forwards & stopping",
+    "link": "https://www.theskatesanctuary.co.uk/events/level-1-roller-skate-fundamentals-17-2027-01-24-10-00",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "10:00 am – 11:00 am"
+  },
+  {
+    "id": 402,
+    "name": "Level 2: Roller Skate Fundamentals (17+)",
+    "day": "24",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "Ramgarhia Sikh Sports Centre",
+    "location": "Leeds, LS7",
+    "price": "See listing for price",
+    "types": [
+      "lesson"
+    ],
+    "desc": "We will support you to feel more confident on your wheels. Skate hire available for a small additional fee. This week: Backwards, Intro to: turning around (C)",
+    "link": "https://www.theskatesanctuary.co.uk/events/level-2-roller-skate-fundamentals-17-2027-01-24-11-00",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "11:00 am – 12:00 pm"
+  },
+  {
+    "id": 403,
+    "name": "Age 5+ Drop-In Skate",
+    "day": "24",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "Ramgarhia Sikh Sports Centre",
+    "location": "Leeds, LS7",
+    "price": "£5",
+    "types": [
+      "social"
+    ],
+    "desc": "Come and skate, shuffle, chat, drink tea. Usually weekday sessions are quieter! All tickets £5. Skate hire available for a small additional fee",
+    "link": "https://www.theskatesanctuary.co.uk/events/age-5-drop-in-skate-2027-01-24-12-00",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "12:00 pm – 2:00 pm"
+  },
+  {
+    "id": 404,
+    "name": "Level 3 Skate Skills Workshop 17+",
+    "day": "24",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "Ramgarhia Sikh Sports Centre",
+    "location": "Leeds, LS7",
+    "price": "See listing for price",
+    "types": [
+      "workshop",
+      "lesson"
+    ],
+    "desc": "1hr level 3 skills class for confident skaters, who want new challenges and excitement. This week: Manuals + Spinning (C)",
+    "link": "https://www.theskatesanctuary.co.uk/events/level-3-skate-skills-workshop-17-2027-01-24-16-30",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "4:30 pm – 5:30 pm"
+  },
+  {
+    "id": 405,
+    "name": "Level 4: Skate Skills Workshop 17+",
+    "day": "24",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "Ramgarhia Sikh Sports Centre",
+    "location": "Leeds, LS7",
+    "price": "See listing for price",
+    "types": [
+      "workshop",
+      "lesson"
+    ],
+    "desc": "1hr level 4 skills class for confident skaters, who want new challenges and excitement. This week: One foot spins + pivots - hurricane kick (C)",
+    "link": "https://www.theskatesanctuary.co.uk/events/level-4-skate-skills-workshop-17-2027-01-24-17-30",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "5:30 pm – 6:30 pm"
+  },
+  {
+    "id": 406,
+    "name": "Age 5+ Drop-In Skate",
+    "day": "25",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "Ramgarhia Sikh Sports Centre",
+    "location": "Leeds, LS7",
+    "price": "£5",
+    "types": [
+      "social"
+    ],
+    "desc": "Come and skate, shuffle, chat, drink tea. Usually weekday sessions are quieter! All tickets £5. Skate hire available for a small additional fee",
+    "link": "https://www.theskatesanctuary.co.uk/events/age-5-drop-in-skate-2027-01-25-12-00",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "12:00 pm – 2:00 pm"
+  },
+  {
+    "id": 407,
+    "name": "Adult Lv2 Skate Course Week 4 (of 6) (17+)",
+    "day": "25",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "The Skate Sanctuary",
+    "location": "Leeds, LS9",
+    "price": "See listing for price",
+    "types": [
+      "lesson"
+    ],
+    "desc": "Continue to Learn with our Level 2 course. Small group size. Intensive 6 week course + bonus class.",
+    "link": "https://www.theskatesanctuary.co.uk/events/adult-lv2-skate-course-week-4-of-6-17-2027-01-25-18-00",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "6:00 pm – 7:30 pm"
+  },
+  {
+    "id": 408,
+    "name": "Adult Lv3 Skate Course Week 4 (of 6) (17+)",
+    "day": "25",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "The Skate Sanctuary",
+    "location": "Leeds, LS9",
+    "price": "See listing for price",
+    "types": [
+      "lesson"
+    ],
+    "desc": "Continue to Learn with our Level 3 course. Small group size. Intensive 6 week course + bonus class.",
+    "link": "https://www.theskatesanctuary.co.uk/events/adult-lv3-skate-course-week-4-of-6-17-2027-01-25-19-30",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "7:30 pm – 9:00 pm"
+  },
+  {
+    "id": 409,
+    "name": "LIVE ONLINE Skate-Start 2027",
+    "day": "26",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "JOIN US LIVE",
+    "location": "Leeds",
+    "price": "See listing for price",
+    "types": [
+      "lesson"
+    ],
+    "desc": "Join Mel for weekly 1 hour training, with full access to replay videos and a group chat.",
+    "link": "https://www.theskatesanctuary.co.uk/events/live-online-skate-start-2027-2027-01-26-19-00",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "7:00 pm – 8:00 pm"
+  },
+  {
+    "id": 410,
+    "name": "Adults Evening Level 1-2 Practice Session",
+    "day": "26",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "The Skate Sanctuary",
+    "location": "Leeds, LS9",
+    "price": "See listing for price",
+    "types": [
+      "social"
+    ],
+    "desc": "Drop in to practise, move or chat. Skate hire available for a small additional fee.",
+    "link": "https://www.theskatesanctuary.co.uk/events/adults-evening-level-1-2-practice-session-2027-01-26-19-30",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "7:30 pm – 9:00 pm"
+  },
+  {
+    "id": 411,
+    "name": "Age 5+ Drop-In Skate",
+    "day": "27",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "Ramgarhia Sikh Sports Centre",
+    "location": "Leeds, LS7",
+    "price": "£5",
+    "types": [
+      "social"
+    ],
+    "desc": "Come and skate, shuffle, chat, drink tea. Usually weekday sessions are quieter! All tickets £5. Skate hire available for a small additional fee",
+    "link": "https://www.theskatesanctuary.co.uk/events/age-5-drop-in-skate-2027-01-27-12-00",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "12:00 pm – 2:00 pm"
+  },
+  {
+    "id": 412,
+    "name": "Kids All Levels Skate Class Age 7+",
+    "day": "27",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "The Skate Sanctuary",
+    "location": "Leeds, LS9",
+    "price": "See listing for price",
+    "types": [
+      "lesson",
+      "family"
+    ],
+    "desc": "Continue to learn new skills and consolidate essential core techniques for skaters. Quad or inlines welcome. Skate hire available for a small additional fee. Please check your child has the experience required for the session.",
+    "link": "https://www.theskatesanctuary.co.uk/events/kids-all-levels-skate-class-age-7-2027-01-27-18-15",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "6:15 pm – 7:15 pm"
+  },
+  {
+    "id": 413,
+    "name": "Focus & Flow 17+ (WEEK 3)",
+    "day": "27",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "The Skate Sanctuary",
+    "location": "Leeds, LS9",
+    "price": "See listing for price",
+    "types": [
+      "lesson"
+    ],
+    "desc": "Suggested Level 3&4 The focus for this block of classes is TBC Week 1 - Preparation drills",
+    "link": "https://www.theskatesanctuary.co.uk/events/focus-flow-17-week-3-2027-01-27-19-30",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "7:30 pm – 9:00 pm"
+  },
+  {
+    "id": 414,
+    "name": "Age 5+ Drop-In Skate",
+    "day": "28",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "Ramgarhia Sikh Sports Centre",
+    "location": "Leeds, LS7",
+    "price": "£5",
+    "types": [
+      "social"
+    ],
+    "desc": "Come and skate, shuffle, chat, drink tea. Usually weekday sessions are quieter! All tickets £5. Skate hire available for a small additional fee",
+    "link": "https://www.theskatesanctuary.co.uk/events/age-5-drop-in-skate-2027-01-28-12-00",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "12:00 pm – 2:00 pm"
+  },
+  {
+    "id": 415,
+    "name": "Adults Thursday Evening Drop In Session",
+    "day": "28",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "The Skate Sanctuary",
+    "location": "Leeds, LS9",
+    "price": "See listing for price",
+    "types": [
+      "social"
+    ],
+    "desc": "Drop in to practise, move or chat. Skate hire available for a small additional fee.",
+    "link": "https://www.theskatesanctuary.co.uk/events/adults-thursday-evening-drop-in-session-2027-01-28-18-00",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "6:00 pm – 7:30 pm"
+  },
+  {
+    "id": 416,
+    "name": "Adult Beginner Skate Course Week 4 (of 6) (17+)",
+    "day": "28",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "The Skate Sanctuary",
+    "location": "Leeds, LS9",
+    "price": "See listing for price",
+    "types": [
+      "lesson"
+    ],
+    "desc": "Adult learn to skate course. Small group size. Intensive 6 week course + bonus class. Absolute beginners.",
+    "link": "https://www.theskatesanctuary.co.uk/events/adult-beginner-skate-course-week-4-of-6-17-2027-01-28-19-30",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "7:30 pm – 9:00 pm"
+  },
+  {
+    "id": 417,
+    "name": "Age 5+ Drop-In Skate",
+    "day": "29",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "Ramgarhia Sikh Sports Centre",
+    "location": "Leeds, LS7",
+    "price": "£5",
+    "types": [
+      "social"
+    ],
+    "desc": "Come and skate, shuffle, chat, drink tea. Usually weekday sessions are quieter! All tickets £5. Skate hire available for a small additional fee",
+    "link": "https://www.theskatesanctuary.co.uk/events/age-5-drop-in-skate-2027-01-29-12-00",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "12:00 pm – 2:00 pm"
+  },
+  {
+    "id": 418,
+    "name": "Student Roller Disco (NUS card holders)",
+    "day": "29",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "Ramgarhia Sikh Sports Centre",
+    "location": "Leeds, LS7",
+    "price": "See listing for price",
+    "types": [
+      "disco"
+    ],
+    "desc": "A special session for NUS card holders - expect disco lights and the occasional game in our studio. Skate hire included",
+    "link": "https://www.theskatesanctuary.co.uk/events/student-roller-disco-nus-card-holders-2027-01-29-17-00",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "5:00 pm – 7:00 pm"
+  },
+  {
+    "id": 419,
+    "name": "Sanctuary Skate n Chill 18+",
+    "day": "29",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "The Skate Sanctuary",
+    "location": "Leeds, LS9",
+    "price": "See listing for price",
+    "types": [
+      "social"
+    ],
+    "desc": "This weeks Friday meetup is at The Skate Sanctuary, come for a chat, skate and boogie at our studio",
+    "link": "https://www.theskatesanctuary.co.uk/events/sanctuary-skate-n-chill-18-2027-01-29-19-00",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "7:00 pm – 9:00 pm"
+  },
+  {
+    "id": 420,
+    "name": "Introduction to... C-Step",
+    "day": "30",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "The Skate Sanctuary",
+    "location": "Leeds, LS9",
+    "price": "See listing for price",
+    "types": [
+      "disco"
+    ],
+    "desc": "Roller Dance series for Level 2+ skaters. This series is designed to help you learn roller dance vocabulary and feel more confident to join in at roller discos, skate parties and festivals. Skate hire available for a small additional fee",
+    "link": "https://www.theskatesanctuary.co.uk/events/introduction-to-c-step-2027-01-30-11-00",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "11:00 am – 12:00 pm"
+  },
+  {
+    "id": 421,
+    "name": "Age 5+ Drop-In Skate",
+    "day": "30",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "Ramgarhia Sikh Sports Centre",
+    "location": "Leeds, LS7",
+    "price": "£5",
+    "types": [
+      "social"
+    ],
+    "desc": "Come and skate, shuffle, chat, drink tea. Usually weekday sessions are quieter! All tickets £5. Skate hire available for a small additional fee",
+    "link": "https://www.theskatesanctuary.co.uk/events/age-5-drop-in-skate-2027-01-30-12-00",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "12:00 pm – 2:00 pm"
+  },
+  {
+    "id": 422,
+    "name": "Adults Afternoon Practise",
+    "day": "30",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "The Skate Sanctuary",
+    "location": "Leeds, LS9",
+    "price": "See listing for price",
+    "types": [
+      "social"
+    ],
+    "desc": "Drop in to practise, move or chat. Skate hire available for a small additional fee.",
+    "link": "https://www.theskatesanctuary.co.uk/events/adults-afternoon-practise-2027-01-30-16-30",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "4:30 pm – 6:00 pm"
+  },
+  {
+    "id": 423,
+    "name": "Level 1 : Roller Skate Fundamentals (17+)",
+    "day": "31",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "Ramgarhia Sikh Sports Centre",
+    "location": "Leeds, LS7",
+    "price": "See listing for price",
+    "types": [
+      "lesson"
+    ],
+    "desc": "Suitable for those with little or no experience on roller skates. We will support you to feel more confident on your wheels. This week: Introduction to roller skating: gearing up, falling, moving forwards & stopping",
+    "link": "https://www.theskatesanctuary.co.uk/events/level-1-roller-skate-fundamentals-17-2027-01-31-10-00",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "10:00 am – 11:00 am"
+  },
+  {
+    "id": 424,
+    "name": "Level 2: Roller Skate Fundamentals (17+)",
+    "day": "31",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "Ramgarhia Sikh Sports Centre",
+    "location": "Leeds, LS7",
+    "price": "See listing for price",
+    "types": [
+      "lesson"
+    ],
+    "desc": "We will support you to feel more confident on your wheels. Skate hire available for a small additional fee. This week: Turn around, Intro to: T-stop (D)",
+    "link": "https://www.theskatesanctuary.co.uk/events/level-2-roller-skate-fundamentals-17-2027-01-31-11-00",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "11:00 am – 12:00 pm"
+  },
+  {
+    "id": 425,
+    "name": "Age 5+ Drop-In Skate",
+    "day": "31",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "Ramgarhia Sikh Sports Centre",
+    "location": "Leeds, LS7",
+    "price": "£5",
+    "types": [
+      "social"
+    ],
+    "desc": "Come and skate, shuffle, chat, drink tea. Usually weekday sessions are quieter! All tickets £5. Skate hire available for a small additional fee",
+    "link": "https://www.theskatesanctuary.co.uk/events/age-5-drop-in-skate-2027-01-31-12-00",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "12:00 pm – 2:00 pm"
+  },
+  {
+    "id": 426,
+    "name": "Level 3 Skate Skills Workshop 17+",
+    "day": "31",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "Ramgarhia Sikh Sports Centre",
+    "location": "Leeds, LS7",
+    "price": "See listing for price",
+    "types": [
+      "workshop",
+      "lesson"
+    ],
+    "desc": "1hr level 3 skills class for confident skaters, who want new challenges and excitement. This week: Slalom + Crossovers (D)",
+    "link": "https://www.theskatesanctuary.co.uk/events/level-3-skate-skills-workshop-17-2027-01-31-16-30",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "4:30 pm – 5:30 pm"
+  },
+  {
+    "id": 427,
+    "name": "Level 4: Skate Skills Workshop 17+",
+    "day": "31",
+    "month": "Jan",
+    "year": "2027",
+    "venue": "Ramgarhia Sikh Sports Centre",
+    "location": "Leeds, LS7",
+    "price": "See listing for price",
+    "types": [
+      "workshop",
+      "lesson"
+    ],
+    "desc": "1hr level 4 skills class for confident skaters, who want new challenges and excitement. This week: Advanced Salom + Tricks - sideways/ snakewalk (D)",
+    "link": "https://www.theskatesanctuary.co.uk/events/level-4-skate-skills-workshop-17-2027-01-31-17-30",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "5:30 pm – 6:30 pm"
+  },
+  {
+    "id": 428,
+    "name": "Adult Lv2 Skate Course Week 5 (of 6) (17+)",
+    "day": "01",
+    "month": "Feb",
+    "year": "2027",
+    "venue": "The Skate Sanctuary",
+    "location": "Leeds, LS9",
+    "price": "See listing for price",
+    "types": [
+      "lesson"
+    ],
+    "desc": "Continue to Learn with our Level 2 course. Small group size. Intensive 6 week course + bonus class.",
+    "link": "https://www.theskatesanctuary.co.uk/events/adult-lv2-skate-course-week-5-of-6-17-2027-02-01-18-00",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "6:00 pm – 7:30 pm"
+  },
+  {
+    "id": 429,
+    "name": "Adult Lv3 Skate Course Week 5 (of 6) (17+)",
+    "day": "01",
+    "month": "Feb",
+    "year": "2027",
+    "venue": "The Skate Sanctuary",
+    "location": "Leeds, LS9",
+    "price": "See listing for price",
+    "types": [
+      "lesson"
+    ],
+    "desc": "Continue to Learn with our Level 3 course. Small group size. Intensive 6 week course + bonus class.",
+    "link": "https://www.theskatesanctuary.co.uk/events/adult-lv3-skate-course-week-5-of-6-17-2027-02-01-19-30",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "7:30 pm – 9:00 pm"
+  },
+  {
+    "id": 430,
+    "name": "LIVE ONLINE Skate-Start 2027",
+    "day": "02",
+    "month": "Feb",
+    "year": "2027",
+    "venue": "JOIN US LIVE",
+    "location": "Leeds",
+    "price": "See listing for price",
+    "types": [
+      "lesson"
+    ],
+    "desc": "Join Mel for weekly 1 hour training, with full access to replay videos and a group chat.",
+    "link": "https://www.theskatesanctuary.co.uk/events/live-online-skate-start-2027-2027-02-02-19-00",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "7:00 pm – 8:00 pm"
+  },
+  {
+    "id": 431,
+    "name": "Kids All Levels Skate Class Age 7+",
+    "day": "03",
+    "month": "Feb",
+    "year": "2027",
+    "venue": "The Skate Sanctuary",
+    "location": "Leeds, LS9",
+    "price": "See listing for price",
+    "types": [
+      "lesson",
+      "family"
+    ],
+    "desc": "Continue to learn new skills and consolidate essential core techniques for skaters. Quad or inlines welcome. Skate hire available for a small additional fee. Please check your child has the experience required for the session.",
+    "link": "https://www.theskatesanctuary.co.uk/events/kids-all-levels-skate-class-age-7-2027-02-03-18-15",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "6:15 pm – 7:15 pm"
+  },
+  {
+    "id": 432,
+    "name": "Focus & Flow 17+ (WEEK 4)",
+    "day": "03",
+    "month": "Feb",
+    "year": "2027",
+    "venue": "The Skate Sanctuary",
+    "location": "Leeds, LS9",
+    "price": "See listing for price",
+    "types": [
+      "lesson"
+    ],
+    "desc": "Suggested Level 3&4 The focus for this block of classes is TBC Week 1 - Preparation drills",
+    "link": "https://www.theskatesanctuary.co.uk/events/focus-flow-17-week-4-2027-02-03-19-30",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "7:30 pm – 9:00 pm"
+  },
+  {
+    "id": 433,
+    "name": "Adult Beginner Skate Course Week 5 (of 6) (17+)",
+    "day": "04",
+    "month": "Feb",
+    "year": "2027",
+    "venue": "The Skate Sanctuary",
+    "location": "Leeds, LS9",
+    "price": "See listing for price",
+    "types": [
+      "lesson"
+    ],
+    "desc": "Adult learn to skate course. Small group size. Intensive 6 week course + bonus class. Absolute beginners.",
+    "link": "https://www.theskatesanctuary.co.uk/events/adult-beginner-skate-course-week-5-of-6-17-2027-02-04-19-30",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "7:30 pm – 9:00 pm"
+  },
+  {
+    "id": 434,
+    "name": "Friday Night Social 17+",
+    "day": "05",
+    "month": "Feb",
+    "year": "2027",
+    "venue": "Ramgarhia Sikh Sports Centre",
+    "location": "Leeds, LS7",
+    "price": "See listing for price",
+    "types": [
+      "social"
+    ],
+    "desc": "Come and skate, have a chat, meet other skaters in the community and unwind! Our skate marshalls are here to ensure everyone has a great time and skate safely.",
+    "link": "https://www.theskatesanctuary.co.uk/events/friday-night-social-17-2027-02-05-19-30",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "7:30 pm – 10:00 pm"
+  },
+  {
+    "id": 435,
+    "name": "Introduction to... Dribbles & Crazy legs",
+    "day": "06",
+    "month": "Feb",
+    "year": "2027",
+    "venue": "The Skate Sanctuary",
+    "location": "Leeds, LS9",
+    "price": "See listing for price",
+    "types": [
+      "disco"
+    ],
+    "desc": "Roller Dance series for Level 2+ skaters. This series is designed to help you learn roller dance vocabulary and feel more confident to join in at roller discos, skate parties and festivals. Skate hire available for a small additional fee",
+    "link": "https://www.theskatesanctuary.co.uk/events/introduction-to-dribbles-crazy-legs-2027-02-06-11-00",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "11:00 am – 12:00 pm"
+  },
+  {
+    "id": 436,
+    "name": "Family Friendly Learn 'n' Roll",
+    "day": "07",
+    "month": "Feb",
+    "year": "2027",
+    "venue": "Ramgarhia Sikh Sports Centre",
+    "location": "Leeds, LS7",
+    "price": "£8",
+    "types": [
+      "disco",
+      "workshop",
+      "family"
+    ],
+    "desc": "A mini roller disco for all ages at the Sikh Centre with a quick workshop to help get you rolling. All tickets £8. Skate hire available for a small additional fee",
+    "link": "https://www.theskatesanctuary.co.uk/events/family-friendly-learn-n-roll-2027-02-07-14-30",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "2:30 pm – 4:00 pm"
+  },
+  {
+    "id": 437,
+    "name": "Roller Skate Super Session Lv 2-4 (14+)",
+    "day": "07",
+    "month": "Feb",
+    "year": "2027",
+    "venue": "Ramgarhia Sikh Sports Centre",
+    "location": "Leeds, LS7",
+    "price": "See listing for price",
+    "types": [
+      "social"
+    ],
+    "desc": "2hrs to develop new skills at the Sikh Sports Hall. Build on the techniques you have learnt in a larger space. Skate hire available. FOCUS for all Levels this month: SPEED and crossover technique",
+    "link": "https://www.theskatesanctuary.co.uk/events/roller-skate-super-session-lv-2-4-14-2027-02-07-16-00",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "4:00 pm – 6:00 pm"
+  },
+  {
+    "id": 438,
+    "name": "Adult Lv2 Skate Course Week 6 (of 6) (17+)",
+    "day": "08",
+    "month": "Feb",
+    "year": "2027",
+    "venue": "The Skate Sanctuary",
+    "location": "Leeds, LS9",
+    "price": "See listing for price",
+    "types": [
+      "lesson"
+    ],
+    "desc": "Continue to Learn with our Level 2 course. Small group size. Intensive 6 week course + bonus class.",
+    "link": "https://www.theskatesanctuary.co.uk/events/adult-lv2-skate-course-week-6-of-6-17-2027-02-08-18-00",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "6:00 pm – 7:30 pm"
+  },
+  {
+    "id": 439,
+    "name": "Adult Lv3 Skate Course Week 6 (of 6) (17+)",
+    "day": "08",
+    "month": "Feb",
+    "year": "2027",
+    "venue": "The Skate Sanctuary",
+    "location": "Leeds, LS9",
+    "price": "See listing for price",
+    "types": [
+      "lesson"
+    ],
+    "desc": "Continue to Learn with our Level 3 course. Small group size. Intensive 6 week course + bonus class.",
+    "link": "https://www.theskatesanctuary.co.uk/events/adult-lv3-skate-course-week-6-of-6-17-2027-02-08-19-30",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "7:30 pm – 9:00 pm"
+  },
+  {
+    "id": 440,
+    "name": "LIVE ONLINE Skate-Start 2027",
+    "day": "09",
+    "month": "Feb",
+    "year": "2027",
+    "venue": "JOIN US LIVE",
+    "location": "Leeds",
+    "price": "See listing for price",
+    "types": [
+      "lesson"
+    ],
+    "desc": "Join Mel for weekly 1 hour training, with full access to replay videos and a group chat.",
+    "link": "https://www.theskatesanctuary.co.uk/events/live-online-skate-start-2027-2027-02-09-19-00",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "7:00 pm – 8:00 pm"
+  },
+  {
+    "id": 441,
+    "name": "Kids All Levels Skate Class Age 7+",
+    "day": "10",
+    "month": "Feb",
+    "year": "2027",
+    "venue": "The Skate Sanctuary",
+    "location": "Leeds, LS9",
+    "price": "See listing for price",
+    "types": [
+      "lesson",
+      "family"
+    ],
+    "desc": "Continue to learn new skills and consolidate essential core techniques for skaters. Quad or inlines welcome. Skate hire available for a small additional fee. Please check your child has the experience required for the session.",
+    "link": "https://www.theskatesanctuary.co.uk/events/kids-all-levels-skate-class-age-7-2027-02-10-18-15",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "6:15 pm – 7:15 pm"
+  },
+  {
+    "id": 442,
+    "name": "Focus & Flow 17+ (WEEK 5)",
+    "day": "10",
+    "month": "Feb",
+    "year": "2027",
+    "venue": "The Skate Sanctuary",
+    "location": "Leeds, LS9",
+    "price": "See listing for price",
+    "types": [
+      "lesson"
+    ],
+    "desc": "Suggested Level 3&4 The focus for this block of classes is TBC Week 1 - Preparation drills",
+    "link": "https://www.theskatesanctuary.co.uk/events/focus-flow-17-week-5-2027-02-10-19-30",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "7:30 pm – 9:00 pm"
+  },
+  {
+    "id": 443,
+    "name": "Adult Beginner Skate Course Week 6 (of 6) (17+)",
+    "day": "11",
+    "month": "Feb",
+    "year": "2027",
+    "venue": "The Skate Sanctuary",
+    "location": "Leeds, LS9",
+    "price": "See listing for price",
+    "types": [
+      "lesson"
+    ],
+    "desc": "Adult learn to skate course. Small group size. Intensive 6 week course + bonus class. Absolute beginners.",
+    "link": "https://www.theskatesanctuary.co.uk/events/adult-beginner-skate-course-week-6-of-6-17-2027-02-11-19-30",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "7:30 pm – 9:00 pm"
+  },
+  {
+    "id": 444,
+    "name": "Introduction to... Combos (& recap)",
+    "day": "13",
+    "month": "Feb",
+    "year": "2027",
+    "venue": "The Skate Sanctuary",
+    "location": "Leeds, LS9",
+    "price": "See listing for price",
+    "types": [
+      "disco"
+    ],
+    "desc": "Roller Dance series for Level 2+ skaters. This series is designed to help you learn roller dance vocabulary and feel more confident to join in at roller discos, skate parties and festivals. Skate hire available for a small additional fee",
+    "link": "https://www.theskatesanctuary.co.uk/events/introduction-to-combos-recap-2027-02-13-11-00",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "11:00 am – 12:00 pm"
+  },
+  {
+    "id": 445,
+    "name": "Valentines Ball Roller Disco 14+",
+    "day": "13",
+    "month": "Feb",
+    "year": "2027",
+    "venue": "WX - Wakefield Exchange",
+    "location": "Wakefield",
+    "price": "See listing for price",
+    "types": [
+      "disco"
+    ],
+    "desc": "Booking now open! 14+ roller disco - The Valentine's Ball is back! Come alone, bring your mates, your teens or significant other(s) for a skate and a boogie at the surroundings of WX Wakefield Exchange.",
+    "link": "https://www.theskatesanctuary.co.uk/events/valentines-ball-roller-disco-14",
+    "free": false,
+    "region": "West Yorkshire",
+    "time": "7:00 pm – 10:00 pm"
   }
 ]
